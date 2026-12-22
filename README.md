@@ -27,8 +27,8 @@ Rendered pruned decision tree graph: `kdd_decision_tree.pdf`.
 - `pandas`, `numpy`, `requests`, `graphviz` (plus system Graphviz binary for PDF rendering)
 
 ```bash
-git clone https://github.com/AlirezasDev/KDD-desiciontree.git
-cd KDD-desiciontree
+git clone https://github.com/AlirezasDev/KDD-decision-tree.git
+cd KDD-decision-tree
 pip install pandas numpy requests graphviz
 
 python KDD.py
@@ -37,7 +37,7 @@ python KDD.py
 ## Project Structure
 
 ```text
-KDD-desiciontree/
+KDD-decision-tree/
 ├── KDD.py                        # Complete preprocessing, from-scratch tree, pruning & evaluation
 ├── kdd_decision_tree.pdf         # Rendered Graphviz visualization of the pruned tree
 ├── kdd_selected.csv              # Feature-selected dataset
